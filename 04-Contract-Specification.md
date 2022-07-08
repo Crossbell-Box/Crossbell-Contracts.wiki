@@ -25,7 +25,7 @@ Specifically, the `uri` passed to the method
 It is expected:
 
 1. The handle is not already taken.
-2. The handle matches the regex  `/^[a-z0-9_\\-]{1,31}$/`
+2. The handle matches the regex  `/^[a-z0-9_\\-]{3,31}$/`
 
 ### setHandle()
 
