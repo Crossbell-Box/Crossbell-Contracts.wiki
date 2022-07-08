@@ -4,7 +4,7 @@
 
 Just like lots of existing social platforms, the user typically starts by creating a character, which will be the entity participating in all the following social activities. The excellent point here is that each character is a sequentially ID'd NFT owned by the creator. There’s no limitation and cannot have limitations on how many characters each address could create or hold. But holding one character NFT doesn’t mean using that character to socialize definitely. So to eliminate unnecessary confusion, each address could select one of his or her characters as the primary character. By default, the first created character is the user’s primary character.
 
-When a character is created, the user could set a human-readable handle as the unique identifier for that character, and also an optional link module that will be triggered once that character is linked in the future. Besides, the nickname, bio, avatars, or some other useful information can be set within a URI that points to such character metadata. Crossbell doesn’t care about whether that URI uses ipfs protocol or https protocol, which is a free choice for applications or users. Just for better data interoperability, Crossbell proposes a suggested character metadata specification [here].
+When a character is created, the user could set a human-readable handle as the unique identifier for that character, and also an optional link module that will be triggered once that character is linked in the future. Besides, the nickname, bio, avatars, or some other useful information can be set within a URI that points to such character metadata. Crossbell doesn’t care about whether that URI uses ipfs protocol or https protocol, which is a free choice for applications or users. Just for better data interoperability, Crossbell proposes a suggested character metadata specification [here](https://github.com/Crossbell-Box/Crossbell-Contracts/wiki/05-URI-and-Metadata-Specification#character-metadata).
 
 All these initialized information could all be updated later at any time.
 
@@ -12,7 +12,7 @@ All these initialized information could all be updated later at any time.
 
 A note is one piece of content created and posted under the character. When a note is created, the user could set a content URI for that note, and also set the link module and mint module for the note. So when that note is linked or minted in the future, the corresponding module can be triggered. 
 
-Similar to character metadata, the content of one note is set by a URI that points to the content metadata. That URI can be ipfs protocol or https protocol or whatever else, which could be freely chosen by applications or users. Crossbell just proposes a suggested note metadata specification [here].
+Similar to character metadata, the content of one note is set by a URI that points to the content metadata. That URI can be ipfs protocol or https protocol or whatever else, which could be freely chosen by applications or users. Crossbell just proposes a suggested note metadata specification [here](https://github.com/Crossbell-Box/Crossbell-Contracts/wiki/05-URI-and-Metadata-Specification#note-metadata).
 
 Besides, when a note is posted, the user could decide whether the content URI, link module, and mint module can be modified using a `locked` flag. With the `locked` set as false, that content URI, link module, and mint module can be modified at any time. Otherwise, they cannot be modified anymore.
 

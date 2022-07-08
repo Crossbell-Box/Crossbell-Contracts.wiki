@@ -12,7 +12,7 @@ Though a crypto address is theoretically enough to recognize different identitie
 - Character
 - Note
 
-A character is created and owned by some crypto address. The character owner is free to post any notes under one of her characters. For more details on `Character` and `Note`, please refer to the [Detailed Design]() sections.
+A character is created and owned by some crypto address. The character owner is free to post any notes under one of her characters. For more details on `Character` and `Note`, please refer to the [Detailed Design](https://github.com/Crossbell-Box/Crossbell-Contracts/wiki/03-Detailed-Design) sections.
 
 # Interaction
 
