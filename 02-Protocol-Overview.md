@@ -92,7 +92,7 @@ The contract has been deployed on:
 
 | Web3Entry Proxy(Use this one for interactions only!) | 0xa6f969045641Cf486a747A2688F3a5A6d43cd0D8 |
 | --- | --- |
-| Web3Entry Implementation | 0x10D900D83eeA4115016de5A4D5d9465753c85ea0 |
+| Web3Entry Implementation | 0x4dd1ed784b0C2bdF58a16e6311ad8E3f533401e8 |
 | Linklist Token Proxy | 0xFc8C75bD5c26F50798758f387B698f207a016b6A |
 | Linklist Token Implementation | 0x7A74557aC8b06D5f13d15BF7444D0c524eB820D0 |
 | InteractionLogic | 0x315f6A340441878A09692d0D59CeE826ff57CDBb |
@@ -102,5 +102,5 @@ The contract has been deployed on:
 | LinkLogic | 0x9BAdE758A6F1A72fecc9922516fa75C8A624D990 |
 | MintNFT | 0x7bB160FAbC629a8B288499cE9B48eEabD46CF3e1 |
 | Periphery | 0x96e96b7AF62D628cE7eb2016D2c1D2786614eA73 |
-| Periphery Implementation | 0x292b399C36b3f0500abE7119519058b2D6B725e2 |
+| Periphery Implementation | 0xa8e7D603bE2E4a472D6e9227dFfFD0b4D6951C37 |
 | Resolver | 0xa5fa5302Be191fA9f8e7C35Cf5758D8bfDF4C90f |
