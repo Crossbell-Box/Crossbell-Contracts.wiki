@@ -102,5 +102,5 @@ The contract has been deployed on:
 | LinkLogic | 0x9BAdE758A6F1A72fecc9922516fa75C8A624D990 |
 | MintNFT | 0x7bB160FAbC629a8B288499cE9B48eEabD46CF3e1 |
 | Periphery | 0x96e96b7AF62D628cE7eb2016D2c1D2786614eA73 |
-| Periphery Implementation | 0xa8e7D603bE2E4a472D6e9227dFfFD0b4D6951C37 |
+| Periphery Implementation | 0x59702aB0abcD5aE5F5e25AF664B93dab59401C32 |
 | Resolver | 0xa5fa5302Be191fA9f8e7C35Cf5758D8bfDF4C90f |
