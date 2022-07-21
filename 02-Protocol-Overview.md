@@ -16,7 +16,7 @@ A character is created and owned by some crypto address. The character owner is 
 
 # Interaction
 
-The most straightforward interaction that happens in social activities we can imagine might be “follow”. But absolutely there are numerous different types of interactions. For example, 
+The most straightforward interaction that happens in social activities we can imagine might be “follow”. But there are numerous different types of interactions. For example, 
 
 - character1 “super follows” character2
 - character3 “dates” with character4
@@ -48,7 +48,7 @@ Each character is natively created to be an NFT.
 
 All the linking objects with the **same link type** and emitted from a **character**, natively aggregate as an NFT. Specifically, linklist can only be transferred along with the character NFT.
 
-Capitalization principles should serve human intuitions. So we exclude the linking objects emitted from a **note** as native NFTs, which don’t aggregate as same meaningful and valuable information as those from a character. 
+Capitalization principles should serve human intuitions. With this in mind, we exclude the linking objects emitted from a **note** as native NFTs, which don’t aggregate as same meaningful and valuable information as those from a character. 
 
 ~~It’s worth noticing that our capitalization principle here on `link` is not so radical. That’s because we still hold the romantic belief that some core values on social interactions should not be capitalized and `link` itself should just describe these interactions as it is.~~ 
 
