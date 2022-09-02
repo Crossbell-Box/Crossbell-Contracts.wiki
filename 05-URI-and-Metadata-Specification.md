@@ -187,25 +187,32 @@ Here’s an example:
 ## Achievement Metadata
 
 ```tsx
-type AchievementMetadata = {
-    title?: string;
-    tier?: string;
+type AchievementMeatadata = {
+    name?: string;
     description?: string;
-    image_url?: string;
+    image?: string;
+    attributes?: { 
+        tier?: "string"
+    }[]
 };
 ```
 
 Achievements are released by crossbell.io as Character-Bound-Token NFTs to celebrate and showcase your journey on Crossbell, giving you a chance to show off your experiences and accomplishments. Detailed rules and specifications will be released on crossbell.io soon.
 
-The `title` here is the name of your achievement, e.g. `talking point` or `influencer`. `tier` indicates version of your achievement, which could be `base`, `bronze`, `silver`, `gold` or `special`.
+`name` here is the title of your achievement, e.g. `talking point` or `influencer`. `tier` indicates version of your achievement, which could be `base`, `bronze`, `silver`, `gold` or `special`.
+
+Here’s an example:
+
 
 Here’s an example:
 
 ```tsx
 {
-    "title": "talking point",
-    "tier": "bronze",
+    "name": "talking point",
     "description": "I got 10 comments/likes on Crossbell!",
-    "image_url": "ipfs://xxx"
+    "image": "ipfs://xxx",
+    "attributes": [{
+        "tier": "bronze"
+    }]
 }
 ```
