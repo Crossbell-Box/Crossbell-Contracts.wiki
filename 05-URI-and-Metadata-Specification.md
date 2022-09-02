@@ -46,7 +46,7 @@ type MediaURIx extends URIx = {
 type MediaURI = MediaURIx | BaseURI;
 
 type AccountURIx extends URIx = {
-		extra?: any; // propabably used for proof 
+		extra?: any; // probably used for proof 
 }
 type AccountURI = AccountURIx | BaseURI;
 
@@ -57,7 +57,7 @@ type AssetURI = AssetURIx | BaseURI;
 
 type URI = URIx | BaseURI;
 
-type CharacterMeatadata = {
+type CharacterMetadata = {
 	type: "csb-character"; //TODO
     name?: string;
     avatars?: MediaURI[]; 
@@ -152,7 +152,7 @@ Another example with proof of connected accounts is:
 ## Note Metadata
 
 ```tsx
-type NoteMeatadata = {
+type NoteMetadata = {
     tags?: string[];
     title?: string;
     type?: "note" | "linklist" | "character"
@@ -187,7 +187,7 @@ Here’s an example:
 ## Achievement Metadata
 
 ```tsx
-type NoteMeatadata = {
+type AchievementMetadata = {
     title?: string;
     tier?: string;
     description?: string;
@@ -195,9 +195,9 @@ type NoteMeatadata = {
 };
 ```
 
-Achievement are realeased by crossbell.io as Character-Bound-Token NFTs to celebrate and showcase your journey on CrossBell, giving you a chance to show off your experiences and accomplishments. Detailed rules and specification will be released on Crossbell.io soon.
+Achievement are released by crossbell.io as Character-Bound-Token NFTs to celebrate and showcase your journey on Crossbell, giving you a chance to show off your experiences and accomplishments. Detailed rules and specification will be released on crossbell.io soon.
 
-The `title` here is the name of your achivement, e.g. `talking point` or `influencer`. `tier` indicates version of your achievement, which could be `base`, `bronze`, `silver`, `gold` or `special`.
+The `title` here is the name of your achievement, e.g. `talking point` or `influencer`. `tier` indicates version of your achievement, which could be `base`, `bronze`, `silver`, `gold` or `special`.
 
 Here’s an example:
 
@@ -205,7 +205,7 @@ Here’s an example:
 {
     "title": "talking point",
     "tier": "bronze",
-    "description": "I got 10 comments/likes on crossbell!",
+    "description": "I got 10 comments/likes on Crossbell!",
     "image_url": "ipfs://xxx"
 }
 ```
