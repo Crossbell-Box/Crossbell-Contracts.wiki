@@ -222,7 +222,7 @@ Here’s an example:
     "description": "I got 10 comments/likes on Crossbell! Check https://xxx for details.",
     "media": [{
         mime_type?: string; 
-		size_in_bytes?: number;
+	size_in_bytes?: number;
     }]
     "attributes": [
     {
