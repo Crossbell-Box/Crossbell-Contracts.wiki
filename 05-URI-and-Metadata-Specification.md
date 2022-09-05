@@ -1,4 +1,4 @@
-# Instance URI
+\# Instance URI
 
 As we mentioned before, it’s possible to link to any object using a URI as long as by which it can be identified. Straightforwardly, we can use a `comment` type link to comment on some article, an image, or a video by their URLs. But what if we want to comment on an NFT on Ethereum, or on Polygon? Easy! Design a universal URI for all network assets! 
 
@@ -36,22 +36,22 @@ The specification defined in TypeScript is as follows:
 ```tsx
 type BaseURI = string; // as URI defined in RFC 3986.
 type URIx = {
-		uri: BaseURI;
-		extensions?: [];
+    uri: BaseURI;
+    extensions?: [];
 }; 
 type MediaURIx extends URIx = {
-		mime_type?: string; 
-		size_in_bytes?: number;
+    mime_type?: string; 
+    size_in_bytes?: number;
 }
 type MediaURI = MediaURIx | BaseURI;
 
 type AccountURIx extends URIx = {
-		extra?: any; // probably used for proof 
+    extra?: any; // probably used for proof 
 }
 type AccountURI = AccountURIx | BaseURI;
 
 type AssetURIx extends URIx = {
-		cached_resource?: string;
+    cached_resource?: string;
 }
 type AssetURI = AssetURIx | BaseURI;
 
@@ -189,12 +189,12 @@ Here’s an example:
 ```tsx
 type BaseURI = string; // as URI defined in RFC 3986.
 type URIx = {
-		uri: BaseURI;
-		extensions?: [];
+    uri: BaseURI;
+    extensions?: [];
 }; 
 type MediaURIx extends URIx = {
-		mime_type?: string; 
-		size_in_bytes?: number;
+    mime_type?: string; 
+    size_in_bytes?: number;
 }
 type MediaURI = MediaURIx | BaseURI;
 
@@ -217,13 +217,12 @@ Here’s an example:
 
 ```tsx
 {
-
     "name": "talking point",
     "description": "I got 10 comments/likes on Crossbell! Check https://xxx for details.",
     "media": [{
         mime_type?: string; 
-	size_in_bytes?: number;
-    }]
+		size_in_bytes?: number;
+    }],
     "attributes": [
     {
         "tier": "bronze"
