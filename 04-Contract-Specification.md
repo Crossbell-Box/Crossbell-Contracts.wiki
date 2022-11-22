@@ -78,33 +78,7 @@ function setPrimaryCharacterId(uint256 characterId) external
 
 This function sets a given character as primary.
 
-### attachLinklist()
 
-```jsx
-function attachLinklist(uint256 linklistId, uint256 characterId) external
-```
-
-| Parameter Name | Type | Description |
-| --- | --- | --- |
-| linklistId | uint256 | The linklist id to attach |
-| characterId | uint256 | The character id to attach for |
-
-This function attaches a linklist to a given character.
-
-Per type only one linklist addressed can be attached.
-
-### detachLinklist()
-
-```jsx
-function detachLinklist(uint256 linklistId, uint256 characterId) external
-```
-
-| Parameter Name | Type | Description |
-| --- | --- | --- |
-| linklistId | uint256 | The linklist id to detach |
-| characterId | uint256 | The character id to detach from |
-
-This function detaches a linklist from a given character.
 
 ### setLinklistUri()
 
